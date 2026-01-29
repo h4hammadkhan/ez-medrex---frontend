@@ -1,0 +1,70 @@
+{
+  "project_info": {
+    "project_number": "628480722385",
+    "project_id": "ezmedrex-cff44",
+    "storage_bucket": "ezmedrex-cff44.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:628480722385:android:0b1a53c318256890c98cf0",
+        "android_client_info": {
+          "package_name": "com.ezmedrex.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "628480722385-1hnn5r1qaag59tfi8cin75uqv99e5ntp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ezmedrex.app",
+            "certificate_hash": "0f374b624093d57d01f3608a4a0b92260b0a3e22"
+          }
+        },
+        {
+          "client_id": "628480722385-ilr8611254j5v46fof020r1evln3d3ec.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ezmedrex.app",
+            "certificate_hash": "9f2fdee2ff58f7519ead0ffd02b13a4dc6c9f3c7"
+          }
+        },
+        {
+          "client_id": "628480722385-qqil3nmjuph2ftc3mk8iqd3g4nqtmear.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ezmedrex.app",
+            "certificate_hash": "7053eff590f44acfdca63c8b579ef2539807c225"
+          }
+        },
+        {
+          "client_id": "628480722385-v3abrf0600drhg09vkpongg2nrdkbkao.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpVW7yodbl8wukwp7_IoM8Aw8J-XqjMp4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "628480722385-bfmhfo9confac0622boioe0m0sbuakh1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "628480722385-0d2lod03joheia5a6om0vo9c0klg5sm6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.ezmedrex.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
